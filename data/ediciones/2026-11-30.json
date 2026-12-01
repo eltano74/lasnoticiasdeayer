@@ -1,0 +1,296 @@
+[
+ {
+  "fecha": "2026-11-30",
+  "rubro": "deporte",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "Semifinales inéditas del Clausura: River-Independiente y Central-Boca",
+  "resena": "Ninguno de los cuatro cruces se había dado en el año. Los equipos llegan golpeados tras unos cuartos de final con varios alargues; fechas y horarios, a confirmar.",
+  "fuente": "Página/12",
+  "url": "https://www.pagina12.com.ar/2026/11/30/river-independiente-y-central-boca-dos-partidos-ineditos-por-un-lugar-en-la-final-del-clausura/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "deporte",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Argentina vuelve al Mundial de básquet después de ocho años",
+  "resena": "La Selección de Prigioni le ganó a Canadá en Zárate y aseguró su lugar en Qatar 2027 sin necesidad de jugar la ventana de febrero.",
+  "fuente": "Página/12",
+  "url": "https://www.pagina12.com.ar/2026/11/30/argentina-vuelve-al-mundial-de-basquet-despues-de-ocho-anos/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "deporte",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Boca va por la Copa Argentina: el miércoles juega la final con Platense",
+  "resena": "Será en Santiago del Estero a las 20. Con el triunfo ante Gimnasia, Arruabarrena superó la efectividad de Bianchi en partidos de eliminación directa.",
+  "fuente": "Infobae",
+  "url": "https://www.infobae.com/deportes/2026/11/30/el-impactante-record-de-bianchi-que-arruabarrena-supero-tras-el-triunfo-de-boca-el-pedido-del-vasco-para-la-final-de-copa-argentina/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "deporte",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "Estudiantes licenció al plantel tras la final y vuelve el 28 de diciembre",
+  "resena": "Después de perder la Libertadores, el Pincha dio vacaciones hasta el inicio de la pretemporada 2027. La continuidad del técnico Medina se evaluará.",
+  "fuente": "El Día",
+  "url": "https://www.eldia.com/deportes/estudiantes-licencio-al-plantel-tras-la-final-de-la-libertadores-cuando-arranca-la-pretemporada-2027-deportes_1796065591"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "deporte",
+  "orden": 5,
+  "destacada": false,
+  "titulo": "Joaquín Debeljuh, de Pergamino, ganó su cuarto título de rally raid",
+  "resena": "El piloto pergaminense se consagró otra vez campeón argentino de la especialidad en la temporada 2026.",
+  "fuente": "La Opinión",
+  "url": "https://laopinionline.ar/articulo/joaquin-debeljuh-campeon-argentino-2026"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "economia",
+  "orden": 1,
+  "destacada": true,
+  "titulo": "Se firmó Argentina LNG: YPF, Eni y XRG invertirán US$50.750 millones",
+  "resena": "El acuerdo se rubricó en el Palacio Libertad con Milei presente. Prevé producir 12 millones de toneladas anuales de GNL con dos buques en el Golfo San Matías; el primero operaría desde 2030.",
+  "fuente": "Infobae",
+  "url": "https://www.infobae.com/economia/2026/11/30/argentina-lng-se-firmo-el-historico-acuerdo-que-permitira-concretar-la-mayor-inversion-privada-de-la-historia-del-pais/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "economia",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "El dólar cerró noviembre en alza y el riesgo país subió a 985 puntos",
+  "resena": "El Banco Nación vendió a $1.630 y el riesgo país sumó 25 puntos, aunque quedó por debajo de los 1.000. El Merval avanzó 1,5% en la jornada.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/politica-y-economia/el-riesgo-pais-volvio-a-subir-pero-por-debajo-de-los-1000-puntos-y-el-dolar-cerro-en-alza-a-1630_617865"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "economia",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Jubilados: el bono de diciembre vuelve a ser de $70.000",
+  "resena": "Un decreto mantuvo el refuerzo sin cambios y la mínima quedará en $523.796,70. El monto no se actualiza desde marzo de 2024.",
+  "fuente": "News Digitales",
+  "url": "https://www.newsdigitales.com/economia/351292-el-bono-de-70-000-para-jubilados-seguira-congelado-de-cuanto-deberia-ser/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "economia",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "La inversión cayó 7,9% interanual en octubre y suma 12 meses en baja",
+  "resena": "Según Ferreres & Asociados, retrocedieron tanto maquinaria y equipos (8,3%) como construcción (7,4%). Contra septiembre, la baja desestacionalizada fue de 4,9%.",
+  "fuente": "Infobae",
+  "url": "https://www.infobae.com/economia/2026/11/30/la-inversion-cayo-casi-8-interanual-en-octubre-y-acumula-12-meses-de-retroceso/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "economia",
+  "orden": 5,
+  "destacada": false,
+  "titulo": "Siguen en diciembre las bonificaciones extra en las tarifas de luz y gas",
+  "resena": "Energía mantuvo un descuento del 50% en el precio del gas y otro adicional del 25% en luz y gas para usuarios con subsidio focalizado, que se iba a eliminar.",
+  "fuente": "La Tecla",
+  "url": "https://www.latecla.info/171535-siguen-los-subsidios-a-la-luz-y-el-gas-la-contradiccion-libertaria"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "entretenimiento",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "Martín Fierro Latino: el Oro fue para ESPN por su cobertura del Mundial",
+  "resena": "La cuarta edición se hizo en Miami. \"Muchachas\" ganó como serie y SportsCenter como programa deportivo.",
+  "fuente": "Infobae",
+  "url": "https://www.infobae.com/teleshow/2026/11/30/uno-por-uno-todos-los-ganadores-del-martin-fierro-latino-2026-quien-se-llevo-el-premio-de-oro/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "entretenimiento",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "\"En el barro\" ya grabó dos temporadas más y suma figuras",
+  "resena": "La serie de Netflix filmó en simultáneo su tercera y cuarta temporada. María Becerra tendrá más peso y Nicki Nicole llegará en la cuarta.",
+  "fuente": "La Nación",
+  "url": "https://www.lanacion.com.ar/espectaculos/en-el-barro-ya-grabo-sus-proximas-dos-temporadas-y-anuncio-incorporaciones-sorpresa-en-el-elenco-nid30112026/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "entretenimiento",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Luis Miguel y Fénix renovaron su alianza para la gira mundial 2027",
+  "resena": "La productora argentina volverá a organizar el tour del cantante por América Latina, Estados Unidos y Europa. Fechas y ciudades, a confirmar.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/espectaculos/luis-miguel-y-fenix-entertainment-amplian-su-colaboracion-con-nueva-gira-mundial-para-2027_618050"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "entretenimiento",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "Peter Hook tocará completos los dos discos de Joy Division en Buenos Aires",
+  "resena": "El show con The Light será el 13 de marzo en C Art Media, con \"Unknown Pleasures\" y \"Closer\" de punta a punta. Las entradas salen el 2 de diciembre.",
+  "fuente": "Página/12",
+  "url": "https://www.pagina12.com.ar/2026/11/30/peter-hook-the-light-regresan-a-buenos-aires/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "entretenimiento",
+  "orden": 5,
+  "destacada": false,
+  "titulo": "El Canal de la Ciudad dejó de emitir en vivo y pasa a repeticiones",
+  "resena": "La señal porteña repite programas mientras avanza su traspaso a Cale Group, que planea su propia grilla para 2027.",
+  "fuente": "La Nación",
+  "url": "https://www.lanacion.com.ar/espectaculos/television/el-canal-que-suspendio-sus-emisiones-en-vivo-y-repetira-programas-grabados-mas-las-novedades-del-nid30112026/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "espectaculos",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "Mirtha Legrand vuelve a la tele con un especial el 19 de diciembre",
+  "resena": "Tras cuatro meses fuera del aire, conducirá una edición de \"La noche de Mirtha\" por El Trece para despedir la temporada, antes de cumplir 100 años en febrero.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/espectaculos/mirtha-legrand-regresa-a-la-television-con-un-especial-en-el-trece_618038"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "espectaculos",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Damon Albarn visitó Abuelas de Plaza de Mayo y tocó con León Gieco",
+  "resena": "El líder de Gorillaz fue recibido por Estela de Carlotto y nietos restituidos. Como agradecimiento interpretó \"On Melancholy Hill\" junto a Gieco.",
+  "fuente": "News Digitales",
+  "url": "https://www.newsdigitales.com/entretenimiento/351281-damon-albarn-visito-la-sede-de-abuelas-de-plaza-de-mayo-tras-tocar-con-gorillaz/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "espectaculos",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Casablancas insultó al público en el Primavera Sound y no habló más",
+  "resena": "El cantante de The Strokes le pidió silencio a los gritos al público porteño y cumplió su aviso: no volvió a dirigirse a la gente en todo el show. Hubo abucheos y aplausos.",
+  "fuente": "La Nación",
+  "url": "https://www.lanacion.com.ar/espectaculos/el-fuerte-insulto-del-cantante-de-the-strokes-al-publico-argentino-en-el-primavera-sound-nid30112026/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "espectaculos",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "Murió Paul McGuinness, el histórico mánager de U2",
+  "resena": "Tenía 75 años y falleció durante una visita a Londres. Representó a la banda irlandesa desde 1978 hasta 2013.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/espectaculos/fallecio-paul-mcguinness-historico-manager-de-u2-a-los-75-anos-en-londres_618041"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "espectaculos",
+  "orden": 5,
+  "destacada": false,
+  "titulo": "El Loco Amato se separó de su productora y suspendió sus shows",
+  "resena": "Fuaa Producciones informó que la desvinculación fue decisión del cantante y que los bailes quedan suspendidos hasta nuevo aviso, con devolución de entradas.",
+  "fuente": "La Popu",
+  "url": "https://www.lapopu.com.ar/noticia/la-popu/el-loco-amato-confirmo-que-se-desvincula-de-su-productora-que-pasara-con-los-shows_618034"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "falopas",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "Pasacalles de amor en Pilar: un desconocido pide perdón a \"Alice\" a cielo abierto",
+  "resena": "Apareció colgado en una esquina con un mensaje encendido de arrepentimiento y declaración eterna. Del autor, ni noticias; de la respuesta de Alice, tampoco. El barrio espera la segunda parte.",
+  "fuente": "Pilar a Diario",
+  "url": "https://www.pilaradiario.com/informacion-general/el-curioso-pasacalles-el-que-un-hombre-busca-recuperar-su-pareja-n5473841",
+  "publicada": "2026-11-30"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "falopas",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Quisieron llevarse la campana de una iglesia en Tolosa y les ganó el peso",
+  "resena": "Dos hombres la desprendieron de madrugada pero no pudieron cargarla, cayó y escaparon. Según los vecinos, hicieron falta cinco personas para levantarla. Sin heridos: solo el orgullo de los ladrones.",
+  "fuente": "Perspectiva Sur",
+  "url": "https://www.perspectivasur.com/1048365678-insolito-quisieron-robar-la-campana-de-una-iglesia-pero-era-tan-pesada-que-la-dejaron-tirada",
+  "publicada": "2026-11-30"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "falopas",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Marín lloró en el escenario cuando Milei lo llamó \"el gran arquitecto\" del GNL",
+  "resena": "En la firma de Argentina LNG, el Presidente le agradeció en público y el titular de YPF rompió en llanto, subió y lo abrazó. Gas licuado y lágrimas sin licuar.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/politica-y-economia/video-horacio-marin-rompio-en-llanto-tras-el-elogio-de-milei_617903",
+  "publicada": "2026-11-30"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "falopas",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "Devoto, capital de la onda: una peatonal porteña es la tercera calle más cool del mundo",
+  "resena": "Time Out puso a Fernández de Enciso en el podio de su ranking 2026, solo detrás de una calle de Bangkok y otra de Londres. Villa Devoto ya pide pasaporte.",
+  "fuente": "Pilar a Diario",
+  "url": "https://www.pilaradiario.com/la-pancha/una-peatonal-portena-fue-elegida-las-tres-calles-mas-cool-del-mundo-este-2026-n5473810",
+  "publicada": "2026-11-30"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "politica",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "El Gobierno oficializó las extraordinarias: 11 temas durante todo diciembre",
+  "resena": "Por decreto publicado en el Boletín Oficial, el Congreso sesionará del 1 al 31 de diciembre. El temario incluye el Presupuesto 2027, la suspensión de las PASO, la ley de soberanía por Malvinas y el Súper RIGI.",
+  "fuente": "Infobae",
+  "url": "https://www.infobae.com/politica/2026/11/30/el-gobierno-publico-el-decreto-de-la-convocatoria-a-extraordinarias-en-que-fechas-sesionaran/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "politica",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "El Gobierno denunció un vuelo sin autorización entre Punta Arenas y Malvinas",
+  "resena": "La Oficina del Presidente informó que la aeronave voló sin plan aceptado ni contacto con el control aéreo argentino, y anunció sanciones y una denuncia penal.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/politica-y-economia/el-gobierno-denuncio-que-un-vuelo-no-autorizado-a-malvinas-violo-el-espacio-aereo-argentino_618044"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "politica",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Kicillof empezó a enviar al Senado bonaerense los pliegos para vacantes judiciales",
+  "resena": "La primera tanda suma 225 postulaciones de jueces, fiscales y defensores; para el Departamento Judicial La Plata hay 15. El resto llegaría en los próximos días.",
+  "fuente": "El Día",
+  "url": "https://www.eldia.com/politica-y-economia/pliegos-judiciales-kicillof-envio-15-postulaciones-para-el-departamento-judicial-la-plata-politica-y-economia_1796068631"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "politica",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "Milei presentó su libro en el Palacio Libertad y anunció cuatro tomos más",
+  "resena": "Ante unas 1.500 personas presentó \"La moral como política de Estado\" y adelantó que la serie seguirá con nuevos volúmenes hasta 2031.",
+  "fuente": "News Digitales",
+  "url": "https://www.newsdigitales.com/politica/351379-entre-la-moral-y-la-politica-milei-presento-su-libro-y-proyecto-su-legado-hasta-2031/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "rubro": "politica",
+  "orden": 5,
+  "destacada": false,
+  "titulo": "Diputados bonaerenses aprobaron obligar a retirar los cables en desuso",
+  "resena": "El proyecto da a las empresas cuatro meses para sacar el cableado que no funciona, con multas de hasta 5.000 salarios mínimos. Ahora debe pasar por el Senado provincial.",
+  "fuente": "Perspectiva Sur",
+  "url": "https://www.perspectivasur.com/1048365668-diputados-bonaerenses-aprobaron-un-proyecto-para-obligar-a-las-empresas-a-retirar-los-cables-en-desuso"
+ }
+]
