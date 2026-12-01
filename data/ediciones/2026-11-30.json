@@ -1,5 +1,6 @@
 [
  {
+  "id": "2026-11-30-deporte-1",
   "fecha": "2026-11-30",
   "rubro": "deporte",
   "orden": 1,
@@ -10,6 +11,7 @@
   "url": "https://www.pagina12.com.ar/2026/11/30/river-independiente-y-central-boca-dos-partidos-ineditos-por-un-lugar-en-la-final-del-clausura/"
  },
  {
+  "id": "2026-11-30-deporte-2",
   "fecha": "2026-11-30",
   "rubro": "deporte",
   "orden": 2,
@@ -20,6 +22,7 @@
   "url": "https://www.pagina12.com.ar/2026/11/30/argentina-vuelve-al-mundial-de-basquet-despues-de-ocho-anos/"
  },
  {
+  "id": "2026-11-30-deporte-3",
   "fecha": "2026-11-30",
   "rubro": "deporte",
   "orden": 3,
@@ -30,6 +33,7 @@
   "url": "https://www.infobae.com/deportes/2026/11/30/el-impactante-record-de-bianchi-que-arruabarrena-supero-tras-el-triunfo-de-boca-el-pedido-del-vasco-para-la-final-de-copa-argentina/"
  },
  {
+  "id": "2026-11-30-deporte-4",
   "fecha": "2026-11-30",
   "rubro": "deporte",
   "orden": 4,
@@ -40,6 +44,7 @@
   "url": "https://www.eldia.com/deportes/estudiantes-licencio-al-plantel-tras-la-final-de-la-libertadores-cuando-arranca-la-pretemporada-2027-deportes_1796065591"
  },
  {
+  "id": "2026-11-30-deporte-5",
   "fecha": "2026-11-30",
   "rubro": "deporte",
   "orden": 5,
@@ -50,6 +55,7 @@
   "url": "https://laopinionline.ar/articulo/joaquin-debeljuh-campeon-argentino-2026"
  },
  {
+  "id": "2026-11-30-economia-1",
   "fecha": "2026-11-30",
   "rubro": "economia",
   "orden": 1,
@@ -60,6 +66,7 @@
   "url": "https://www.infobae.com/economia/2026/11/30/argentina-lng-se-firmo-el-historico-acuerdo-que-permitira-concretar-la-mayor-inversion-privada-de-la-historia-del-pais/"
  },
  {
+  "id": "2026-11-30-economia-2",
   "fecha": "2026-11-30",
   "rubro": "economia",
   "orden": 2,
@@ -70,6 +77,7 @@
   "url": "https://www.cadena3.com/noticia/politica-y-economia/el-riesgo-pais-volvio-a-subir-pero-por-debajo-de-los-1000-puntos-y-el-dolar-cerro-en-alza-a-1630_617865"
  },
  {
+  "id": "2026-11-30-economia-3",
   "fecha": "2026-11-30",
   "rubro": "economia",
   "orden": 3,
@@ -80,6 +88,7 @@
   "url": "https://www.newsdigitales.com/economia/351292-el-bono-de-70-000-para-jubilados-seguira-congelado-de-cuanto-deberia-ser/"
  },
  {
+  "id": "2026-11-30-economia-4",
   "fecha": "2026-11-30",
   "rubro": "economia",
   "orden": 4,
@@ -90,6 +99,7 @@
   "url": "https://www.infobae.com/economia/2026/11/30/la-inversion-cayo-casi-8-interanual-en-octubre-y-acumula-12-meses-de-retroceso/"
  },
  {
+  "id": "2026-11-30-economia-5",
   "fecha": "2026-11-30",
   "rubro": "economia",
   "orden": 5,
@@ -100,6 +110,7 @@
   "url": "https://www.latecla.info/171535-siguen-los-subsidios-a-la-luz-y-el-gas-la-contradiccion-libertaria"
  },
  {
+  "id": "2026-11-30-entretenimiento-1",
   "fecha": "2026-11-30",
   "rubro": "entretenimiento",
   "orden": 1,
@@ -110,6 +121,7 @@
   "url": "https://www.infobae.com/teleshow/2026/11/30/uno-por-uno-todos-los-ganadores-del-martin-fierro-latino-2026-quien-se-llevo-el-premio-de-oro/"
  },
  {
+  "id": "2026-11-30-entretenimiento-2",
   "fecha": "2026-11-30",
   "rubro": "entretenimiento",
   "orden": 2,
@@ -120,6 +132,7 @@
   "url": "https://www.lanacion.com.ar/espectaculos/en-el-barro-ya-grabo-sus-proximas-dos-temporadas-y-anuncio-incorporaciones-sorpresa-en-el-elenco-nid30112026/"
  },
  {
+  "id": "2026-11-30-entretenimiento-3",
   "fecha": "2026-11-30",
   "rubro": "entretenimiento",
   "orden": 3,
@@ -130,6 +143,7 @@
   "url": "https://www.cadena3.com/noticia/espectaculos/luis-miguel-y-fenix-entertainment-amplian-su-colaboracion-con-nueva-gira-mundial-para-2027_618050"
  },
  {
+  "id": "2026-11-30-entretenimiento-4",
   "fecha": "2026-11-30",
   "rubro": "entretenimiento",
   "orden": 4,
@@ -140,6 +154,7 @@
   "url": "https://www.pagina12.com.ar/2026/11/30/peter-hook-the-light-regresan-a-buenos-aires/"
  },
  {
+  "id": "2026-11-30-entretenimiento-5",
   "fecha": "2026-11-30",
   "rubro": "entretenimiento",
   "orden": 5,
@@ -150,6 +165,7 @@
   "url": "https://www.lanacion.com.ar/espectaculos/television/el-canal-que-suspendio-sus-emisiones-en-vivo-y-repetira-programas-grabados-mas-las-novedades-del-nid30112026/"
  },
  {
+  "id": "2026-11-30-espectaculos-1",
   "fecha": "2026-11-30",
   "rubro": "espectaculos",
   "orden": 1,
@@ -160,6 +176,7 @@
   "url": "https://www.cadena3.com/noticia/espectaculos/mirtha-legrand-regresa-a-la-television-con-un-especial-en-el-trece_618038"
  },
  {
+  "id": "2026-11-30-espectaculos-2",
   "fecha": "2026-11-30",
   "rubro": "espectaculos",
   "orden": 2,
@@ -170,6 +187,7 @@
   "url": "https://www.newsdigitales.com/entretenimiento/351281-damon-albarn-visito-la-sede-de-abuelas-de-plaza-de-mayo-tras-tocar-con-gorillaz/"
  },
  {
+  "id": "2026-11-30-espectaculos-3",
   "fecha": "2026-11-30",
   "rubro": "espectaculos",
   "orden": 3,
@@ -180,6 +198,7 @@
   "url": "https://www.lanacion.com.ar/espectaculos/el-fuerte-insulto-del-cantante-de-the-strokes-al-publico-argentino-en-el-primavera-sound-nid30112026/"
  },
  {
+  "id": "2026-11-30-espectaculos-4",
   "fecha": "2026-11-30",
   "rubro": "espectaculos",
   "orden": 4,
@@ -190,6 +209,7 @@
   "url": "https://www.cadena3.com/noticia/espectaculos/fallecio-paul-mcguinness-historico-manager-de-u2-a-los-75-anos-en-londres_618041"
  },
  {
+  "id": "2026-11-30-espectaculos-5",
   "fecha": "2026-11-30",
   "rubro": "espectaculos",
   "orden": 5,
@@ -200,6 +220,7 @@
   "url": "https://www.lapopu.com.ar/noticia/la-popu/el-loco-amato-confirmo-que-se-desvincula-de-su-productora-que-pasara-con-los-shows_618034"
  },
  {
+  "id": "2026-11-30-falopas-1",
   "fecha": "2026-11-30",
   "rubro": "falopas",
   "orden": 1,
@@ -211,6 +232,7 @@
   "publicada": "2026-11-30"
  },
  {
+  "id": "2026-11-30-falopas-2",
   "fecha": "2026-11-30",
   "rubro": "falopas",
   "orden": 2,
@@ -222,6 +244,7 @@
   "publicada": "2026-11-30"
  },
  {
+  "id": "2026-11-30-falopas-3",
   "fecha": "2026-11-30",
   "rubro": "falopas",
   "orden": 3,
@@ -233,6 +256,7 @@
   "publicada": "2026-11-30"
  },
  {
+  "id": "2026-11-30-falopas-4",
   "fecha": "2026-11-30",
   "rubro": "falopas",
   "orden": 4,
@@ -244,6 +268,7 @@
   "publicada": "2026-11-30"
  },
  {
+  "id": "2026-11-30-politica-1",
   "fecha": "2026-11-30",
   "rubro": "politica",
   "orden": 1,
@@ -254,6 +279,7 @@
   "url": "https://www.infobae.com/politica/2026/11/30/el-gobierno-publico-el-decreto-de-la-convocatoria-a-extraordinarias-en-que-fechas-sesionaran/"
  },
  {
+  "id": "2026-11-30-politica-2",
   "fecha": "2026-11-30",
   "rubro": "politica",
   "orden": 2,
@@ -264,6 +290,7 @@
   "url": "https://www.cadena3.com/noticia/politica-y-economia/el-gobierno-denuncio-que-un-vuelo-no-autorizado-a-malvinas-violo-el-espacio-aereo-argentino_618044"
  },
  {
+  "id": "2026-11-30-politica-3",
   "fecha": "2026-11-30",
   "rubro": "politica",
   "orden": 3,
@@ -274,6 +301,7 @@
   "url": "https://www.eldia.com/politica-y-economia/pliegos-judiciales-kicillof-envio-15-postulaciones-para-el-departamento-judicial-la-plata-politica-y-economia_1796068631"
  },
  {
+  "id": "2026-11-30-politica-4",
   "fecha": "2026-11-30",
   "rubro": "politica",
   "orden": 4,
@@ -284,6 +312,7 @@
   "url": "https://www.newsdigitales.com/politica/351379-entre-la-moral-y-la-politica-milei-presento-su-libro-y-proyecto-su-legado-hasta-2031/"
  },
  {
+  "id": "2026-11-30-politica-5",
   "fecha": "2026-11-30",
   "rubro": "politica",
   "orden": 5,
