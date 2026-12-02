@@ -18,11 +18,9 @@ La actualización diaria lee este archivo. Para sumar un medio, agregá una lín
 - Diario Hoy | diariohoy.net
 - 0221 | 0221.com.ar
 
-## Fuente recomendada para Noticias falopas
-- Argos | Instagram @argosdiario (web a confirmar) — tiene muchas notas insólitas: revisarlo todos los días para el rubro falopas.
-
 ## Solo referencia de tono (NO es fuente de hechos)
 - Revista Barcelona | revistabarcelona.com.ar — satírica: sus notas son inventadas. Sirve para inspirar el tono humorístico de "Noticias falopas", nunca para cargar una nota ni tomar un dato.
+- Argos | Instagram @argosdiario — cuenta de redes (sin web) que replica videos virales sin citar la fuente. Sirve solo como pista de temas para "Noticias falopas": si el usuario manda algo de ahí, buscar la nota original en un medio y citar ese medio, nunca a Argos.
 
 ## Medios locales bonaerenses, por municipio
 Municipio | Medio | Dominio
