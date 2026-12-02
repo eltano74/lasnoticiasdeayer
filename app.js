@@ -17,7 +17,8 @@ const ICO={
 };
 const AT='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg>';
 const REDES=[
-  {id:"instagram",label:"Instagram",base:"https://www.instagram.com/"}
+  {id:"instagram",label:"Instagram",base:"https://www.instagram.com/"},
+  {id:"youtube",label:"YouTube",base:"https://www.youtube.com/@",ico:'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg>'}
   /* Para sumar más redes: {id:"x",label:"X",base:"https://x.com/"}, {id:"tiktok",label:"TikTok",base:"https://www.tiktok.com/@"}, {id:"facebook",label:"Facebook",base:"https://www.facebook.com/"} */
 ];
 const BAJADA={falopas:"Lo insólito del país, tal cual pasó. No es joda, aunque parezca."};
@@ -41,7 +42,7 @@ function days(){return Object.keys(state.index?.dias||{}).sort()}
 function redUrl(r,v){v=(v||"").trim();if(!v)return null;if(/^https?:\/\//i.test(v))return safeUrl(v)==="#"?null:v;const h=v.replace(/^@/,"").replace(/[^A-Za-z0-9._-]/g,"");return h?r.base+h:null}
 function renderSocial(){
   const cfg=state.index?.config?.redes||{};
-  $("social").innerHTML=`<span class="lab">Seguinos</span>`+REDES.map(r=>{const u=redUrl(r,cfg[r.id]);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${AT}${r.label}</a>`:`<span class="off" title="Muy pronto">${AT}${r.label}</span>`}).join("");
+  $("social").innerHTML=`<span class="lab">Seguinos</span>`+REDES.map(r=>{const u=redUrl(r,cfg[r.id]);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${r.ico||AT}${r.label}</a>`:`<span class="off" title="Muy pronto">${r.ico||AT}${r.label}</span>`}).join("");
 }
 function renderTabs(){
   const all=[{id:"todas",label:"Todas"},...RUBROS];
