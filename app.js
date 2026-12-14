@@ -18,6 +18,7 @@ const ICO={
 const AT='<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg>';
 const REDES=[
   {id:"instagram",label:"Instagram",base:"https://www.instagram.com/"},
+  {id:"facebook",label:"Facebook",base:"https://www.facebook.com/",ico:'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M15.5 8H14a2 2 0 0 0-2 2v11M9.5 13h5"/></svg>'},
   {id:"youtube",label:"YouTube",base:"https://www.youtube.com/@",ico:'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg>'}
   /* Para sumar más redes: {id:"x",label:"X",base:"https://x.com/"}, {id:"tiktok",label:"TikTok",base:"https://www.tiktok.com/@"}, {id:"facebook",label:"Facebook",base:"https://www.facebook.com/"} */
 ];
