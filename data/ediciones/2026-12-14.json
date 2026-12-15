@@ -1,0 +1,213 @@
+[
+ {
+  "id": "2026-12-14-deporte-1",
+  "fecha": "2026-12-14",
+  "rubro": "deporte",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "Boca mueve el mercado: Galarza quiere llegar y Francisco Álvarez está en carpeta",
+  "resena": "El volante de Talleres manifestó su deseo de jugar en Boca, que además sigue al zaguero de Argentinos como posible refuerzo para 2027.",
+  "fuente": "Página/12",
+  "url": "https://www.pagina12.com.ar/2026/12/14/boca-comienza-a-agitar-el-mercado-de-pases/"
+ },
+ {
+  "id": "2026-12-14-deporte-2",
+  "fecha": "2026-12-14",
+  "rubro": "deporte",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "El TC abrirá el 2027 en Rosario y la ACTC premió a Santero y a los campeones",
+  "resena": "La primera fecha será el 13 y 14 de febrero en el autódromo Juan Manuel Fangio. En la gala también se distinguió, entre otros, a Agustín Canapino y Bautista Damiani.",
+  "fuente": "Cadena 3",
+  "url": "https://cadena3.com/noticia/nacionales/cadena3-en-la-actc-argentina-con-la-premiacion-de-sus-campeones-y-el-anuncio-de-los-calendarios-2027_621976"
+ },
+ {
+  "id": "2026-12-14-deporte-3",
+  "fecha": "2026-12-14",
+  "rubro": "deporte",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "River piensa en refuerzos y sigue de cerca a Facundo Buonanotte",
+  "resena": "Tras ganar el Clausura, el club busca sumar un extremo. El exjugador de Central está a préstamo en el Elche y su pase es del Brighton; por ahora no hay oferta.",
+  "fuente": "La Capital",
+  "url": "https://lacapital.com.ar/ovacion/river-mira-el-mercado-pases-y-apunta-un-ex-central-como-posible-refuerzo-n10297504.html"
+ },
+ {
+  "id": "2026-12-14-economia-1",
+  "fecha": "2026-12-14",
+  "rubro": "economia",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "El riesgo país subió a 971 puntos y el dólar blue tocó los $1.700",
+  "resena": "Los bonos en dólares cayeron por cuarta rueda seguida, mientras el Merval avanzó 1,8%. El oficial minorista quedó en $1.655 en el Banco Nación, a la espera de la reunión de Caputo con Bessent.",
+  "fuente": "MDZ",
+  "url": "https://www.mdzol.com/economia/2026/12/14/a-la-espera-de-la-cumbre-de-caputo-con-bessent-el-riesgo-pais-ascendio-a-971-puntos-2002207.html"
+ },
+ {
+  "id": "2026-12-14-economia-2",
+  "fecha": "2026-12-14",
+  "rubro": "economia",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Inflación de noviembre: las consultoras esperan un dato por debajo del 2%",
+  "resena": "El INDEC difunde el martes 15 a las 16 el IPC de noviembre. Tras el 2,2% de octubre, el consenso privado anticipa una desaceleración de los precios.",
+  "fuente": "News Digitales",
+  "url": "https://www.newsdigitales.com/economia/352536-indec-difunde-este-martes-15-la-inflacion-de-noviembre-que-esperan-las-consultoras/"
+ },
+ {
+  "id": "2026-12-14-economia-3",
+  "fecha": "2026-12-14",
+  "rubro": "economia",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "La construcción en La Plata acumula diez trimestres seguidos en baja",
+  "resena": "Un relevamiento de la Facultad de Ciencias Económicas de la UNLP ubica la actividad casi 30% por debajo del segundo trimestre de 2023, pese a un leve repunte interanual.",
+  "fuente": "El Día",
+  "url": "https://www.eldia.com/la-ciudad/en-la-plata-la-construccion-ya-acumula-diez-trimestres-en-baja-la-ciudad_1797294690"
+ },
+ {
+  "id": "2026-12-14-economia-4",
+  "fecha": "2026-12-14",
+  "rubro": "economia",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "Provincia convocó a estatales y docentes a paritarias antes de fin de año",
+  "resena": "Los estatales se sientan el miércoles 16 y los docentes el jueves 17. El gobierno bonaerense todavía no confirmó cuándo pagará la segunda cuota del aguinaldo.",
+  "fuente": "Infocielo",
+  "url": "https://www.infocielo.com/politica-y-economia/paritarias-la-provincia-convoco-a-estatales-y-docentes-para-rediscutir-salarios"
+ },
+ {
+  "id": "2026-12-14-entretenimiento-1",
+  "fecha": "2026-12-14",
+  "rubro": "entretenimiento",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "Una escultora de Azul expuso por tercera vez en el Carrousel del Louvre",
+  "resena": "Sonia Aguilar Centeno, que trabaja el acero en torno a la figura humana, mostró su obra en París en octubre y ahora quiere exhibir esas mismas piezas en su ciudad.",
+  "fuente": "El Tiempo (Azul)",
+  "url": "https://diarioeltiempo.com.ar/nota-del-taller-en-azul-al-louvre--tercera-experiencia-internacional-210978"
+ },
+ {
+  "id": "2026-12-14-entretenimiento-2",
+  "fecha": "2026-12-14",
+  "rubro": "entretenimiento",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Córdoba abre una semana de muestras y adelanta su agenda cultural 2027",
+  "resena": "El lunes se inauguraron dos exposiciones en el Paseo del Buen Pastor, una con fotos de edificios transformadas con IA. Para 2027 se anunció Nabucco en el Teatro Libertador.",
+  "fuente": "El Objetivo",
+  "url": "https://elobjetivo.com.ar/contenido/103707/la-agencia-cordoba-cultura-renovo-sus-propuestas-para-disfrutar-esta-semana"
+ },
+ {
+  "id": "2026-12-14-entretenimiento-3",
+  "fecha": "2026-12-14",
+  "rubro": "entretenimiento",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Premian al Instituto de Astrofísica de La Plata con un estímulo de la Fundación Williams",
+  "resena": "El IALP fue uno de los diez grupos distinguidos en el país y compartió el rubro Astronomía con el Observatorio de Córdoba. Recibirá un subsidio para investigar durante 2027.",
+  "fuente": "El Día",
+  "url": "https://www.eldia.com/la-ciudad/distinguieron-al-instituto-de-astrofisica-de-la-plata-con-un-premio-cientifico-la-ciudad_1797293968"
+ },
+ {
+  "id": "2026-12-14-espectaculos-1",
+  "fecha": "2026-12-14",
+  "rubro": "espectaculos",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "Mirtha y Susana, otra vez juntas en televisión después de 15 años",
+  "resena": "Mirtha Legrand recibirá a Susana Giménez en un especial de La noche de Mirtha que irá el sábado 19 por El Trece. Su último encuentro televisivo fue en 2011, en el living de Telefe.",
+  "fuente": "A24",
+  "url": "https://www.a24.com/primiciasya/mirtha-legrand-y-susana-gimenez-juntas-otra-vez-cuanto-rating-hicieron-su-ultimo-encuentro-televisivo-n1625672"
+ },
+ {
+  "id": "2026-12-14-espectaculos-2",
+  "fecha": "2026-12-14",
+  "rubro": "espectaculos",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Slayer, con Kreator, eligió el Movistar Arena para los 40 años de Reign in Blood",
+  "resena": "La banda de thrash metal programó para el lunes su única fecha argentina, con el disco de 1986 tocado completo. Volvía al país después de siete años.",
+  "fuente": "Tiempo Argentino",
+  "url": "https://www.tiempoar.com.ar/ta_article/slayer-argentina-reign-in-blood/"
+ },
+ {
+  "id": "2026-12-14-espectaculos-3",
+  "fecha": "2026-12-14",
+  "rubro": "espectaculos",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Arrancó Atrapados, el reality de encierro por YouTube con Ubfal y De la Canal",
+  "resena": "El ciclo de convivencia se estrenó el lunes por la noche en el canal CTRL y durará 21 días. En sus primeras horas ya generó debate en redes por los retos a una participante.",
+  "fuente": "News Digitales",
+  "url": "https://www.newsdigitales.com/farandula/352463-bullying-a-camilota-en-atrapados-el-reality-de-youtube-que-es-furor-en-la-web/"
+ },
+ {
+  "id": "2026-12-14-falopas-1",
+  "fecha": "2026-12-14",
+  "rubro": "falopas",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "Un ruso conoció la caminata post boliche en Playa Grande y quedó en shock",
+  "resena": "Semyon filmó la marea de gente volviendo a casa por la costa marplatense al amanecer y preguntó si eso pasa seguido. Las redes le explicaron que en verano es casi patrimonio cultural.",
+  "fuente": "0223",
+  "url": "https://www.0223.com.ar/nota/2026-12-14-13-13-0-argentinos-esto-pasa-seguido-en-mar-del-plata-la-reaccion-de-un-ruso-al-ver-la-salida-de-los-boliches-en-mar-del-plata",
+  "publicada": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14-falopas-2",
+  "fecha": "2026-12-14",
+  "rubro": "falopas",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Tiró basura en la esquina, un vecino lo filmó y la camioneta terminó secuestrada",
+  "resena": "En Mar del Plata, el video de un vecino permitió leer la patente de una Renault Master usada para dejar residuos en Alfonsina Storni y Chubut. El que avisa no es traidor: la camioneta quedó retenida.",
+  "fuente": "0223",
+  "url": "https://www.0223.com.ar/nota/2026-12-14-11-12-0-por-cochino-tiro-basura-en-un-terreno-lo-encontraron-y-le-secuestraron-la-camioneta",
+  "publicada": "2026-12-14"
+ },
+ {
+  "id": "2026-12-14-politica-1",
+  "fecha": "2026-12-14",
+  "rubro": "politica",
+  "orden": 1,
+  "destacada": true,
+  "titulo": "Semana intensa en el Congreso: PASO, Presupuesto 2027 y Ley Malvinas en agenda",
+  "resena": "Con Milei en la cumbre del G20 en Miami, el oficialismo busca suspender las PASO, aprobar la Ley de Defensa de la Soberanía y cambiar biocombustibles; en el Senado el eje es el Presupuesto 2027.",
+  "fuente": "El Destape",
+  "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-lunes-14-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261214072220"
+ },
+ {
+  "id": "2026-12-14-politica-2",
+  "fecha": "2026-12-14",
+  "rubro": "politica",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Promulgaron la ley de Propiedad Privada, que limita la venta de tierras a extranjeros",
+  "resena": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada, que pone trabas a las expropiaciones, modifica los desalojos y restituye la Ley de Tierras rurales.",
+  "fuente": "Página/12",
+  "url": "https://www.pagina12.com.ar/2026/12/14/dolar-blue-dolar-hoy-a-cuanto-cotizan-el-lunes-14-de-diciembre-de-2026/"
+ },
+ {
+  "id": "2026-12-14-politica-3",
+  "fecha": "2026-12-14",
+  "rubro": "politica",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Cambios en la SIDE: salen Cecati y Colombo y niegan que Santiago Caputo asuma un cargo",
+  "resena": "Tras el despido de unos 100 agentes, dejan el organismo los jefes de Contrainteligencia y del Servicio de Inteligencia. Se desmintió que el asesor presidencial vaya a dirigir operaciones.",
+  "fuente": "La Política Online",
+  "url": "https://www.lapoliticaonline.com/politica/niegan-que-santiago-caputo-analice-asumir-como-director-general-de-operaciones-de-la-side/"
+ },
+ {
+  "id": "2026-12-14-politica-4",
+  "fecha": "2026-12-14",
+  "rubro": "politica",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "Legislatura bonaerense: sesión en espejo el jueves para votar el Presupuesto 2027",
+  "resena": "Diputados y Senado provinciales sesionarán el 17 de diciembre. El Presupuesto prevé gastos por $58,6 billones; el pedido de deuda por US$1.000 millones quedó para 2027.",
+  "fuente": "Infocielo",
+  "url": "https://www.infocielo.com/politica-y-economia/sesion-en-espejo-en-la-legislatura-diputados-y-el-senado-convocaron-para-este-jueves-y-kicillof-se-encamina-a-tener-presupuesto"
+ }
+]
