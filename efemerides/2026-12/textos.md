@@ -35,7 +35,19 @@ Las jornadas que cambiaron el país
 Hace 25 años, entre el 19 y el 20 de diciembre de 2001: corralito, cacerolazos, estado de sitio y la renuncia de Fernando de la Rúa. En pocos días hubo cinco presidentes.
 #LaHojaDeAyer #Efemérides #2001 #Memoria
 
+## 24/12 — Nochebuena
+Que la mesa sea larga y la sobremesa, más 🎄🥂
+Vitel toné, pan dulce, sidra y el brindis de las doce. Desde La Hoja de Ayer, ¡feliz Navidad para vos y los tuyos!
+¿Qué no puede faltar en tu mesa? 👇
+#LaHojaDeAyer #Nochebuena #Navidad #FelizNavidad
+
 ## 30/12 — Cromañón (placa sobria)
 Cromañón. 194 nunca más 🕯️
 El 30 de diciembre de 2004, un incendio durante un recital en el barrio de Once se llevó 194 vidas, la mayoría jóvenes. Memoria para ellos y para que no vuelva a pasar.
 #LaHojaDeAyer #Cromañón #Memoria
+
+## 31/12 — Fin de año
+Chau 2026, hola 2027 🥂✨
+Brindemos por un año con menos ceros, más sobremesas y noticias que den ganas de leer. Gracias por acompañarnos todo el año. ¡Feliz año nuevo!
+¿Qué le pedís al 2027? 👇
+#LaHojaDeAyer #FelizAñoNuevo #2027 #FinDeAño
