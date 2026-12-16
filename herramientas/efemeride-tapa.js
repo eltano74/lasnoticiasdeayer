@@ -1,7 +1,7 @@
 // Placa de efeméride estilo "tapa de diario" de La Hoja de Ayer.
 // Uso: node herramientas/efemeride-tapa.js efemeride.json salida.png [posteo|historia]
 // efemeride.json: {"fechaLarga":"DOMINGO 18 DE DICIEMBRE DE 2022","hace":"Hace 4 años","volanta":"MUNDIAL QATAR 2022",
-//   "titulo","bajada","tono":"celeste|rojo|dorado|memoria"}
+//   "titulo","bajada","tono":"celeste|rojo|verde|esperanza|dorado|memoria|negro"}
 // "memoria": versión sobria en blanco y negro, para fechas trágicas.
 const {chromium}=require('playwright');const fs=require('fs');
 const [,,path,out,formato='posteo']=process.argv;
@@ -11,10 +11,12 @@ const T={celeste:{bg:'#F3ECDD',ink:'#17191E',acc:'#3E8FD0',accInk:'#FFFFFF',sub:
          rojo:{bg:'#F3ECDD',ink:'#17191E',acc:'#B3261E',accInk:'#FFFFFF',sub:'#3F3A33'},
          verde:{bg:'#F3ECDD',ink:'#17191E',acc:'#1F6B45',accInk:'#FFFFFF',sub:'#3F3A33'},
          dorado:{bg:'#14161C',ink:'#F3ECDD',acc:'#D9A93B',accInk:'#14161C',sub:'#CFC7B6'},
+         negro:{bg:'#0E0F11',ink:'#ECEBE7',acc:'#ECEBE7',accInk:'#0E0F11',sub:'#B8B9BE'},
+         esperanza:{bg:'#EEF3E6',ink:'#17191E',acc:'#2E8B4E',accInk:'#FFFFFF',sub:'#36423A'},
          memoria:{bg:'#E4E3DF',ink:'#111214',acc:'#111214',accInk:'#E4E3DF',sub:'#3A3B3F'}};
-const C=T[E.tono]||T.celeste;const mem=E.tono==='memoria';
+const C=T[E.tono]||T.celeste;const mem=E.tono==='memoria'||E.tono==='negro';
 const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const grain=`background-image:radial-gradient(${mem?'rgba(0,0,0,.035)':'rgba(120,90,40,.05)'} 1px,transparent 1px);background-size:6px 6px`;
+const grain=`background-image:radial-gradient(${E.tono==='negro'?'rgba(255,255,255,.04)':mem?'rgba(0,0,0,.035)':'rgba(120,90,40,.05)'} 1px,transparent 1px);background-size:6px 6px`;
 const html=(t,b)=>`<html><head><style>*{box-sizing:border-box;margin:0}
 .m{font-family:'DejaVu Sans Mono',monospace;letter-spacing:.16em;font-weight:700}
 .rule{height:0;border-top:${mem?3:4}px solid ${C.ink}}.rule2{height:9px;border-top:4px solid ${C.ink};border-bottom:2px solid ${C.ink}}</style></head><body>
