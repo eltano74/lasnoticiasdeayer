@@ -1,0 +1,213 @@
+[
+ {
+  "id": "2026-12-16-deporte-1",
+  "fecha": "2026-12-16",
+  "rubro": "deporte",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "Arruabarrena le contestó a Di Carlo por la Sudamericana y el Clausura",
+  "resena": "El DT de Boca se mostró harto de la discusión que abrió el presidente de River, quien sostuvo que el Clausura vale más que la copa continental, y dijo que cada uno defiende lo que gana.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/deportes/rodolfo-arruabarrena-se-expresa-sobre-la-controversia-entre-la-sudamericana-y-el-clausura_622603"
+ },
+ {
+  "id": "2026-12-16-deporte-2",
+  "fecha": "2026-12-16",
+  "rubro": "deporte",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Gimnasia ofertó al Lille para quedarse con Ignacio Miramón",
+  "resena": "Con el préstamo del mediocampista a punto de vencer el 31 de diciembre, la dirigencia tripera envió una propuesta formal para comprar parte de su pase y crece el optimismo.",
+  "fuente": "El Día",
+  "url": "http://www.eldia.com/deportes/gimnasia-elevo-una-oferta-al-lille-para-retener-a-miramon-y-crece-el-optimismo-la-ciudad_1797469426"
+ },
+ {
+  "id": "2026-12-16-deporte-3",
+  "fecha": "2026-12-16",
+  "rubro": "deporte",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "La Reserva de Racing se quedó con el Trofeo de Campeones ante Talleres",
+  "resena": "Tras un 0-0 en los 90 minutos y en el alargue, la Academia se impuso en la definición por penales.",
+  "fuente": "Bolavip",
+  "url": "https://bolavip.com/ar/futbolargentino/noticias-de-racing-hoy-el-interes-por-nahuel-losada-y-el-titulo-de-la-reserva"
+ },
+ {
+  "id": "2026-12-16-economia-1",
+  "fecha": "2026-12-16",
+  "rubro": "economia",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "El PBI cayó 1,6% en el tercer trimestre y el país entró en recesión técnica",
+  "resena": "Según el INDEC, la actividad bajó por segundo trimestre consecutivo y retrocedió 1,3% interanual, con caídas en la inversión y las exportaciones.",
+  "fuente": "A24",
+  "url": "https://www.a24.com/economia/el-pbi-cayo-16-el-tercer-trimestre-2026-y-se-confirmo-la-recesion-tecnica-n1626572"
+ },
+ {
+  "id": "2026-12-16-economia-2",
+  "fecha": "2026-12-16",
+  "rubro": "economia",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "El Banco Central compró USD 175 millones, la mayor cifra en dos meses",
+  "resena": "Con esa adquisición, las compras de la entidad en 2026 suman casi USD 17.000 millones. El dólar mayorista bajó por segundo día consecutivo.",
+  "fuente": "Infobae",
+  "url": "https://www.infobae.com/economia/2026/12/16/el-banco-central-efectuo-la-mayor-compra-de-dolares-en-dos-meses-y-suma-casi-usd-17000-millones-en-2026/"
+ },
+ {
+  "id": "2026-12-16-economia-3",
+  "fecha": "2026-12-16",
+  "rubro": "economia",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Paritaria estatal bonaerense: la Provincia no presentó oferta salarial",
+  "resena": "ATE, UPCN y FEGEPPBA expusieron sus reclamos en el Ministerio de Trabajo. Los salarios acumulan 26% de suba en el año contra una inflación de 28,3% a noviembre; ATE pidió un aumento retroactivo al 1° de diciembre.",
+  "fuente": "Diario Hoy",
+  "url": "https://diariohoy.net/politica/paritaria-estatales-provincia-no-presento-oferta-salarial-291351"
+ },
+ {
+  "id": "2026-12-16-economia-4",
+  "fecha": "2026-12-16",
+  "rubro": "economia",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "Rutas nacionales: las deudas de infraestructura que frenan a la Provincia",
+  "resena": "Un relevamiento marca falta de autopistas, circunvalaciones y buenos accesos, con Bahía Blanca como punto crítico. Citan una estimación de US$ 25.000 millones anuales en pérdidas por el mal mantenimiento vial.",
+  "fuente": "Agencia DIB",
+  "url": "https://dib.com.ar/sociedad/rutas-nacionales-las-deudas-infraestructura-que-afectan-los-corredores-bonaerenses-n58027"
+ },
+ {
+  "id": "2026-12-16-entretenimiento-1",
+  "fecha": "2026-12-16",
+  "rubro": "entretenimiento",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "MasterChef Celebrity volvió a liderar con la gala de última chance",
+  "resena": "El reality de cocina conducido por Wanda Nara tuvo picos de 13,2 puntos según Kantar IBOPE y se quedó otra vez con su franja horaria, con amplia diferencia sobre el resto de los canales.",
+  "fuente": "Noticias24 (NA)",
+  "url": "https://www.noticias24.com.ar/2026/12/16/la-gala-de-ultima-chance-de-masterchef-celebrity-se-impuso-en-el-rating/"
+ },
+ {
+  "id": "2026-12-16-entretenimiento-2",
+  "fecha": "2026-12-16",
+  "rubro": "entretenimiento",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "La Orquesta Sinfónica Juvenil Bonaerense tocó en el cierre de \"Los del fondo\"",
+  "resena": "Jóvenes músicos formados en las orquestas escuela de la Provincia se presentaron en vivo en el último programa del año del ciclo de Luzu TV que conduce Joaquín \"Pollo\" Álvarez.",
+  "fuente": "Agencia DIB",
+  "url": "https://dib.com.ar/sociedad/la-orquesta-sinfonica-juvenil-bonaerense-cerro-el-programa-los-del-fondo-luzu-tv-n58046"
+ },
+ {
+  "id": "2026-12-16-entretenimiento-3",
+  "fecha": "2026-12-16",
+  "rubro": "entretenimiento",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Rancagua, el pueblo de Pergamino que rescató su estación de 118 años",
+  "resena": "Nacido en 1911 junto al ferrocarril y con nombre de una ciudad chilena ligada a San Martín, el pueblo perdió el tren pero sus vecinos preservaron el edificio y le dieron un nuevo uso. Propuesta para una escapada.",
+  "fuente": "Canal 26",
+  "url": "https://www.canal26.com/turismo/2026/12/15/a-18-kilometros-de-pergamino-un-pueblo-bonaerense-conserva-una-estacion-de-118-anos-y-comparte-nombre-con-una-ciudad-clave-en-la-historia-de-san-martin/"
+ },
+ {
+  "id": "2026-12-16-espectaculos-1",
+  "fecha": "2026-12-16",
+  "rubro": "espectaculos",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "La China Suárez y Mauro Icardi anunciaron que esperan su primer hijo",
+  "resena": "La actriz y el futbolista confirmaron el embarazo con una publicación en redes que llevaba la fecha del anuncio, a pocas semanas de cumplir dos años de relación.",
+  "fuente": "News Digitales",
+  "url": "https://www.newsdigitales.com/farandula/352718-la-china-suarez-y-mauro-icardi-esperan-un-hijo-la-foto-con-la-que-confirmaron-la-noticia/"
+ },
+ {
+  "id": "2026-12-16-espectaculos-2",
+  "fecha": "2026-12-16",
+  "rubro": "espectaculos",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Indio Solari: la Justicia reconoció a su hijo Bruno como único heredero",
+  "resena": "La resolución en la sucesión deja en manos de Bruno el control de las marcas del músico y designa a Virginia Mones Ruiz como administradora provisoria del patrimonio.",
+  "fuente": "El Día",
+  "url": "http://www.eldia.com/policiales/la-justicia-declaro-al-heredero-del-indio-solari-y-definio-el-futuro-de-su-obra-policiales_1797456672"
+ },
+ {
+  "id": "2026-12-16-espectaculos-3",
+  "fecha": "2026-12-16",
+  "rubro": "espectaculos",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Nancy Pazos contó al aire cómo fue su recuperación tras una cirugía estética",
+  "resena": "La conductora habló en Radio 10 sobre el lifting facial que se hizo, se mostró conforme con el resultado y cuestionó las imágenes falsas sobre su rostro que circularon en redes.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/espectaculos/nancy-pazos-compartio-su-experiencia-tras-cirugia-estetica-tengo-muchos-puntos-en-la-cara_622437"
+ },
+ {
+  "id": "2026-12-16-falopas-1",
+  "fecha": "2026-12-16",
+  "rubro": "falopas",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "Juli Poggio confundió pasaportes con su mamá y la que se quedó en tierra fue ella",
+  "resena": "Volviendo de París, la ex Gran Hermano descubrió en el check-in que tenía el documento de su madre. La mamá llegó a canjearlo y voló; Juli, a dormir al hotel del aeropuerto y a pagar el cambio de pasaje.",
+  "fuente": "LM Neuquén",
+  "url": "https://www.lmneuquen.com/espectaculos/julieta-poggio-perdio-su-vuelo-la-argentina-un-error-insolito-con-quien-intercambio-su-pasaporte-n1265239",
+  "publicada": "2026-12-16"
+ },
+ {
+  "id": "2026-12-16-falopas-2",
+  "fecha": "2026-12-16",
+  "rubro": "falopas",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Riquelme dio una nota en vivo, se hartó de las \"preguntas raras\" y cortó",
+  "resena": "En TyC Sports hizo el balance de un año con tres títulos, pero cuando le preguntaron por 2027 respondió con ironía y se despidió. El 2027 quedó para otro móvil.",
+  "fuente": "El Destape",
+  "url": "https://www.eldestapeweb.com/centroatras/futbol/riquelme-pudrio-tyc-sports-abandono-movil-vivo-no-te-podes-ir-asi-20261216101006",
+  "publicada": "2026-12-16"
+ },
+ {
+  "id": "2026-12-16-politica-1",
+  "fecha": "2026-12-16",
+  "rubro": "politica",
+  "orden": 1,
+  "destacada": true,
+  "titulo": "Diputados convirtió en ley la suspensión de las PASO para 2027",
+  "resena": "La reforma electoral se aprobó con 139 votos a favor, 113 en contra y una abstención. Además de eliminar las primarias del año próximo, incorpora Ficha Limpia y cambios en la Boleta Única.",
+  "fuente": "Perfil",
+  "url": "https://www.perfil.com/politica/segui-en-vivo-el-debate-en-diputados-sobre-las-paso-y-la-ley-malvinas-aDPoY6J7YWEc"
+ },
+ {
+  "id": "2026-12-16-politica-2",
+  "fecha": "2026-12-16",
+  "rubro": "politica",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Ley Malvinas: media sanción en Diputados tras seis horas de debate",
+  "resena": "El proyecto de Defensa de la Soberanía Nacional, que endurece sanciones a la explotación de recursos en Malvinas sin aval argentino, obtuvo 138 votos contra 110. Ahora pasa al Senado, sin fecha.",
+  "fuente": "Infobae",
+  "url": "https://www.infobae.com/politica/2026/12/17/ley-malvinas-diputados-aprobo-la-ley-que-endurece-las-penas-a-la-explotacion-ilegal-de-recursos-en-las-islas/"
+ },
+ {
+  "id": "2026-12-16-politica-3",
+  "fecha": "2026-12-16",
+  "rubro": "politica",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Residentes bonaerenses pararon y marcharon a la Casa de la Provincia",
+  "resena": "Los médicos residentes reclamaron un salario inicial de $2,6 millones, mejores condiciones laborales, más presupuesto para hospitales públicos y la devolución de descuentos por días de paro.",
+  "fuente": "News Digitales",
+  "url": "https://www.newsdigitales.com/politica/352633-residentes-bonaerenses-paran-y-marchan-por-un-salario-inicial-de-2-6-millones/"
+ },
+ {
+  "id": "2026-12-16-politica-4",
+  "fecha": "2026-12-16",
+  "rubro": "politica",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "\"Navidad de los Sin Pan\": cortes y protestas frente a súper en La Plata",
+  "resena": "Organizaciones sociales reclamaron alimentos en la previa de las Fiestas con cortes en accesos y concentraciones en hipermercados y mayoristas. La jornada se replicó en más de 500 puntos del país.",
+  "fuente": "El Día",
+  "url": "https://www.eldia.com/la-ciudad/caos-y-piquetes-en-la-plata-por-el-reclamo-de-alimentos-frente-a-hipermercados-y-mayoristas-la-ciudad_1797446338"
+ }
+]
