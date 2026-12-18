@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T11:16:01.943676+00:00",
+ "actualizado": "2026-12-18T11:15:52.908788+00:00",
  "config": {
   "eslogan": "Lo que pasó, en un solo lugar.",
   "redes": {
@@ -425,6 +425,17 @@
     "espectaculos": 3,
     "falopas": 2,
     "politica": 4
+   }
+  },
+  "2026-12-17": {
+   "total": 23,
+   "rubros": {
+    "deporte": 4,
+    "economia": 5,
+    "entretenimiento": 3,
+    "espectaculos": 4,
+    "falopas": 2,
+    "politica": 5
    }
   }
  }
