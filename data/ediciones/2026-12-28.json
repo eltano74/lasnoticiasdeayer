@@ -1,1 +1,247 @@
-[]
+[
+ {
+  "id": "2026-12-28-deporte-1",
+  "fecha": "2026-12-28",
+  "rubro": "deporte",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "Boca negocia por Mateo Del Blanco, lateral argentino del Estrasburgo",
+  "resena": "El defensor de 23 años, que salió de Unión por unos US$ 2,5 millones, sumó seis partidos en Francia. Boca busca cerrar su primer refuerzo antes de la pretemporada.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/boca-juniors/boca-juniors-busca-reforzar-su-defensa-con-un-argentino-que-juega-en-europa_625663"
+ },
+ {
+  "id": "2026-12-28-deporte-2",
+  "fecha": "2026-12-28",
+  "rubro": "deporte",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Diez argentinos tienen lugar directo en el cuadro del Abierto de Australia",
+  "resena": "Francisco Cerúndolo, 20° del ranking, encabeza la delegación para el primer Grand Slam del año, que se juega en Melbourne del 17 al 31 de enero.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/tenis/el-abierto-de-australia-confirmo-a-diez-tenistas-argentinos-para-el-primer-grand-slam-del-ano_625659"
+ },
+ {
+  "id": "2026-12-28-deporte-3",
+  "fecha": "2026-12-28",
+  "rubro": "deporte",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Los mellizos Romero vuelven juntos a Cerro Porteño",
+  "resena": "Ángel y Óscar fueron presentados en el club paraguayo donde empezaron sus carreras, tras quedar libres de Boca y de Huracán.",
+  "fuente": "Cadena 3 (NA)",
+  "url": "https://www.cadena3.com/noticia/deportes/angel-y-oscar-romero-se-reunen-en-cerro-porteno-tras-dejar-boca-y-huracan_625709"
+ },
+ {
+  "id": "2026-12-28-deporte-4",
+  "fecha": "2026-12-28",
+  "rubro": "deporte",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "Alex Woiski, de raíces marplatenses, salió campeón doble con Deportivo Táchira",
+  "resena": "El volante ganó el Clausura 2026 y la Copa de Venezuela en su primer semestre en el club, con 14 partidos, dos goles y dos asistencias.",
+  "fuente": "0223",
+  "url": "https://www.0223.com.ar/nota/2026-12-28-10-2-0-hijo-de-marplatense-river-le-puso-una-clausula-millonaria-y-lo-mando-al-container-se-fue-a-venezuela-y-consiguio-dos-titulos"
+ },
+ {
+  "id": "2026-12-28-economia-1",
+  "fecha": "2026-12-28",
+  "rubro": "economia",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "El Merval cayó más de 2% tras el ataque a Cuba y el riesgo país rozó los 800 puntos",
+  "resena": "La bolsa porteña y los ADR bajaron en una jornada de cautela global, mientras los bonos resistieron mejor. En diciembre, los títulos en dólares acumulan subas de hasta 10,9%.",
+  "fuente": "Ámbito",
+  "url": "https://www.ambito.com/finanzas/los-bonos-dolares-operan-tendencia-mixta-y-el-riesgo-pais-se-ubica-debajo-los-800-puntos-n6360242"
+ },
+ {
+  "id": "2026-12-28-economia-2",
+  "fecha": "2026-12-28",
+  "rubro": "economia",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Colectivos y subte porteños suben 3,5% desde el 1° de enero",
+  "resena": "El boleto mínimo de colectivo en la Ciudad pasa a $1.031,71 con SUBE registrada y el subte a $2.034 para los primeros 20 viajes. Los peajes porteños aumentan 1,5%.",
+  "fuente": "News Digitales",
+  "url": "https://www.newsdigitales.com/economia/353658-aumentan-los-colectivos-y-el-subte-en-caba-cuanto-costara-viajar-desde-enero-de-2027/"
+ },
+ {
+  "id": "2026-12-28-economia-3",
+  "fecha": "2026-12-28",
+  "rubro": "economia",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Colegios privados subvencionados aumentarán en promedio 5% en marzo",
+  "resena": "El ajuste alcanza a unos 4.800 colegios bonaerenses y 850 porteños. En Provincia, la cuota de inicial y primaria con subvención total tendrá un tope de $42.390 mensuales.",
+  "fuente": "0223",
+  "url": "https://www.0223.com.ar/nota/2026-12-28-16-49-0-cuanto-subiran-las-cuotas-de-colegios-privados-en-marzo-de-2027-en-provincia-y-ciudad-de-buenos-aires"
+ },
+ {
+  "id": "2026-12-28-economia-4",
+  "fecha": "2026-12-28",
+  "rubro": "economia",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "Mar del Plata concentró el 40,6% de los desembarques pesqueros del país en 2026",
+  "resena": "Hasta el 15 de diciembre se descargaron 347.082 toneladas en el puerto marplatense, según datos oficiales. El variado costero, en cambio, cayó 34% y marcó su piso en cuatro años.",
+  "fuente": "0223",
+  "url": "https://www.0223.com.ar/nota/2026-12-28-7-51-0-imparable-el-puerto-de-mar-del-plata-concentro-el-40-6-de-los-desembarques-pesqueros-del-pais"
+ },
+ {
+  "id": "2026-12-28-entretenimiento-1",
+  "fecha": "2026-12-28",
+  "rubro": "entretenimiento",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "MuniSim, el juego gratuito para ser intendente de una ciudad argentina",
+  "resena": "Creado por el ingeniero Luciano Ramagnano, se juega en el navegador: hay que manejar el presupuesto, atender reclamos, negociar con el Concejo y buscar la reelección en 48 meses.",
+  "fuente": "News Digitales",
+  "url": "https://www.newsdigitales.com/politica/353600-furor-por-el-juego-que-te-permite-ser-intendente-coimas-gestion-rosca-y-elecciones/"
+ },
+ {
+  "id": "2026-12-28-entretenimiento-2",
+  "fecha": "2026-12-28",
+  "rubro": "entretenimiento",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Cómo nació en la escollera marplatense el nombre de Pescado Rabioso",
+  "resena": "Según contó David Lebón, el nombre surgió mientras caminaba con Spinetta por la escollera y vieron a un pescador sacarle el anzuelo a un pez. La banda debutó en mayo de 1972.",
+  "fuente": "0223",
+  "url": "https://www.0223.com.ar/nota/2026-12-28-12-33-0-caminaban-por-la-escollera-de-mar-del-plata-y-bautizaron-a-una-banda-mitica-del-rock-nacional"
+ },
+ {
+  "id": "2026-12-28-entretenimiento-3",
+  "fecha": "2026-12-28",
+  "rubro": "entretenimiento",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "De Messi al Papa: el repaso de las grandes coberturas de 2026",
+  "resena": "La radio repasó un año marcado por el último Mundial del capitán, la visita de León XIV, el título de Belgrano y Colapinto en la Fórmula 1.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/sociedad/de-messi-a-leon-xiv-cadena-3-cierra-un-2026-historico-con-miles-de-kilometros-y-grandes-coberturas_625509"
+ },
+ {
+  "id": "2026-12-28-espectaculos-1",
+  "fecha": "2026-12-28",
+  "rubro": "espectaculos",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "Internaron de urgencia a Guillermo Coppola",
+  "resena": "El ex mánager de Maradona fue internado el lunes, según informaron periodistas de espectáculos en redes. No hubo parte médico oficial; la última versión indicaba que estaba controlado.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/espectaculos/internaron-de-urgencia-a-guillermo-coppola-hay-preocupacion-por-su-estado-de-salud_625708"
+ },
+ {
+  "id": "2026-12-28-espectaculos-2",
+  "fecha": "2026-12-28",
+  "rubro": "espectaculos",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Se cancela definitivamente el show de Fito Páez en Rosario que frenó la lluvia",
+  "resena": "El recital del Anfiteatro, reprogramado para el 22 y cortado tras cuatro temas por la tormenta, no tendrá nueva fecha. Las devoluciones se piden desde el 4 de enero.",
+  "fuente": "Cadena 3",
+  "url": "https://www.cadena3.com/noticia/espectaculos/cancelaron-definitivamente-el-show-reprogramado-de-fito-paez-en-rosario-_625677"
+ },
+ {
+  "id": "2026-12-28-espectaculos-3",
+  "fecha": "2026-12-28",
+  "rubro": "espectaculos",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Moria Casán propuso que el bebé de Icardi y la China Suárez se llame Galo",
+  "resena": "En su programa de El Trece, la conductora sugirió el nombre por el paso del delantero por el Galatasaray. La pareja todavía no confirmó cómo llamará al varón que esperan.",
+  "fuente": "News Digitales",
+  "url": "https://www.newsdigitales.com/farandula/353645-el-insolito-nombre-que-moria-casan-propuso-para-el-bebe-de-la-china-suarez-y-mauro-icardi/"
+ },
+ {
+  "id": "2026-12-28-falopas-1",
+  "fecha": "2026-12-28",
+  "rubro": "falopas",
+  "orden": 1,
+  "destacada": false,
+  "titulo": "¿Messi dueño de un club de futsal de Elda? Justo el Día de los Inocentes",
+  "resena": "El Nueva Elda anunció en X a Leo como su nuevo propietario, nada menos que un 28 de diciembre. Las redes huelen a inocentada y el entorno de Messi lo niega. Gambeta digital.",
+  "fuente": "News Digitales",
+  "url": "https://www.newsdigitales.com/deportes/353676-broma-de-inocentes-el-anuncio-sobre-messi-en-el-futsal-espanol-que-genera-dudas/",
+  "publicada": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-falopas-2",
+  "fecha": "2026-12-28",
+  "rubro": "falopas",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "Cámara sin tapa, gatito adentro: lo rescató Osse… aunque la cámara era de Telefónica",
+  "resena": "En Mar del Plata, operarios de Osse bajaron con escalera y una campera para sacar al michi, que salió corriendo sano y salvo. La cámara ni siquiera era de ellos: héroes ad honorem.",
+  "fuente": "0223",
+  "url": "https://www.0223.com.ar/nota/2026-12-28-15-47-0-un-pequeno-milagro-operarios-de-osse-rescataron-a-un-gatito-que-cayo-en-una-camara-subterranea",
+  "publicada": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-falopas-3",
+  "fecha": "2026-12-28",
+  "rubro": "falopas",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Chapuzón furtivo en Bahía: se metió en la pileta del vecino y ofreció pagar con limones",
+  "resena": "Los dueños estaban de viaje y lo vieron por la cámara. Cuando lo encararon por WhatsApp, el bañista propuso un trueque de limones y le bajó el tono: \"fue un chapuzón nada más\".",
+  "fuente": "FM Todo Música",
+  "url": "https://fmtodomusica.com/viral-en-bahia-blanca-se-metio-a-la-pileta-del-vecino-y-lo-pescaron-por-camara/",
+  "publicada": "2026-12-21"
+ },
+ {
+  "id": "2026-12-28-politica-1",
+  "fecha": "2026-12-28",
+  "rubro": "politica",
+  "orden": 1,
+  "destacada": true,
+  "titulo": "Milei viaja a Mar-a-Lago para una cena con Trump tras el ataque de EE.UU. a Cuba",
+  "resena": "El Presidente partía el lunes a las 23 hacia Florida para la cena del Escudo de las Américas y vuelve el miércoles. El domingo había ofrecido ayuda argentina para la \"liberación\" de Cuba.",
+  "fuente": "Infobae (EFE)",
+  "url": "https://www.infobae.com/america/agencias/2026/12/28/milei-viaja-a-eeuu-para-participar-en-una-cena-con-trump-tras-el-ataque-contra-cuba/"
+ },
+ {
+  "id": "2026-12-28-politica-2",
+  "fecha": "2026-12-28",
+  "rubro": "politica",
+  "orden": 2,
+  "destacada": false,
+  "titulo": "La Legislatura bonaerense cerró el año sin Ley de Financiamiento ni reelecciones",
+  "resena": "Se aprobaron el Presupuesto 2027 y la Ley Impositiva, pero quedaron para febrero el endeudamiento, las Letras del Tesoro, más de 130 pliegos judiciales y la reelección indefinida de intendentes.",
+  "fuente": "Infocielo",
+  "url": "https://www.infocielo.com/politica-y-economia/sin-acuerdos-antes-de-fin-de-ano-kicillof-se-queda-sin-letras-del-tesoro-y-80-intendentes-arrancan-2027-sin-saber-si-pueden-reelegir"
+ },
+ {
+  "id": "2026-12-28-politica-3",
+  "fecha": "2026-12-28",
+  "rubro": "politica",
+  "orden": 3,
+  "destacada": false,
+  "titulo": "Kicillof reunió a 40 intendentes del MDF y reclamó PASO bonaerenses para 2027",
+  "resena": "En La Plata, el gobernador juntó a los jefes comunales de su espacio, que avisaron que negociarán con el resto del peronismo pero sin ceder lugares en las listas.",
+  "fuente": "News Digitales",
+  "url": "https://www.newsdigitales.com/politica/353674-kicillof-reunio-a-40-intendentes-y-el-mdf-endurecio-su-postura-para-2027/"
+ },
+ {
+  "id": "2026-12-28-politica-4",
+  "fecha": "2026-12-28",
+  "rubro": "politica",
+  "orden": 4,
+  "destacada": false,
+  "titulo": "La Provincia envía un convoy a Reconquista para armar un centro de evacuados",
+  "resena": "Defensa Civil y la Policía bonaerense llevan carpas, catres, agua y personal para montar un centro para 300 personas. Bianco anunció una misión solidaria hacia Santa Fe y Chaco.",
+  "fuente": "Letra P",
+  "url": "https://www.letrap.com.ar/politica/axel-kicillof-envia-ayuda-reconquista-y-refuerza-su-alianza-un-cacique-del-pj-santa-fe-n5429334"
+ },
+ {
+  "id": "2026-12-28-politica-5",
+  "fecha": "2026-12-28",
+  "rubro": "politica",
+  "orden": 5,
+  "destacada": false,
+  "titulo": "Santilli comparó la gestión de Kicillof con Cuba y se perfiló para la gobernación",
+  "resena": "El jefe de Gabinete escribió que en 2027 terminarán con \"el modelo cubano\" en la Provincia. Desde el gobierno bonaerense, Carlos Bianco le contestó por la falta de asistencia de Nación.",
+  "fuente": "El Día",
+  "url": "http://www.eldia.com/politica-y-economia/santilli-vamos-a-terminar-con-el-modelo-cubano-de-kicillof-en-la-provincia-politica-y-economia_1798460616"
+ }
+]
